@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "740056854137",
+    "firebase_url": "https://kidscare-1e1c5-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "kidscare-1e1c5",
+    "storage_bucket": "kidscare-1e1c5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:740056854137:android:253ca18838140674fceea8",
+        "android_client_info": {
+          "package_name": "com.example.egg_detection_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDf-xCxD97usojMp3hG5ooiyPazmtxCYBQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
